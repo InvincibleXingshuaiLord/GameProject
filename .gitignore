@@ -1,0 +1,13 @@
+# Build output
+build/
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.sln.user
+
+# Intermediate files
+*.obj
+*.pdb
+*.ilk
+*.exp
